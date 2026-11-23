@@ -7,4 +7,15 @@ package collections.buildList
 fun main() {
     val double = List(9, { it * 2 })
     println(double)
+
+    // Copying functions
+    val joe = Person("Joe")
+    val sourceList = mutableListOf(joe, Person("Nkwantabisa"))
+    sourceList.add(Person("Joseph"))
+    joe.name = "Mensah"
+
+    val copyList = sourceList.toList()
+    println(copyList)
 }
+
+data class Person(var name: String)
