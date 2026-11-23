@@ -16,6 +16,12 @@ fun main() {
 
     val copyList = sourceList.toList()
     println(copyList)
+
+    // Can be used to convert one function to another
+    val numList = mutableListOf(1, 2, 2, 3, 3, 4, 5, 6)
+    val newNumList = numList.toSet()
+    println(newNumList)
+
 }
 
 data class Person(var name: String)
