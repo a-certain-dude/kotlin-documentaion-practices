@@ -5,7 +5,7 @@ package collections.buildList
 // of numbers of the result of each multiplication.
 
 fun main() {
-    val double = List(9, { it * 2 })
+    val double = List(size = 9, init = { index -> index * 2 })
     println(double)
 
     // Copying functions
