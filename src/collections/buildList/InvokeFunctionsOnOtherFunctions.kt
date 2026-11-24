@@ -11,4 +11,10 @@ fun main() {
     val new: List<String> = wordsOfFive.filter { it.length < 5 }
     println(new)
 
+    // Map to transform data into a new list
+    val calcMultiplication = listOf(56, 2, 3, 4, 5, 6)
+    val newResult = calcMultiplication.map { num -> num * 2 }
+    println(newResult)
+
+
 }
