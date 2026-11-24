@@ -22,6 +22,15 @@ fun main() {
     val newNumList = numList.toSet()
     println(newNumList)
 
+    // Collection referencing to prevent mutability
+    val someNumbers = mutableListOf(1, 4, 8, 0, 5, 3, null)
+    val newSomeNumbers: List<Int?> = someNumbers
+    // newSomeNumbers.add() this gives error as the variable type (List) is read Only(immutability)
+    someNumbers.add(null)
+    someNumbers.add(9)
+    println(newSomeNumbers)
+
+
 }
 
 data class Person(var name: String)
