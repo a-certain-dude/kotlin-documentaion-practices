@@ -18,4 +18,14 @@ fun main() {
     println(newResult)
 
 
+    // associateWith creates a map with the referenced collection being the Key obeyed
+    // lambda of associateWith function becoming the Value
+
+    val towns = listOf("Amasaman", "Asato", "Aswoshi", "Asante Mampong", "Abutia", "Abotoase")
+    val newTowns = towns.associateWith { value -> value.length }
+    println(newTowns)
+    val mapingss = mutableMapOf<String, Int>("Amasaman" to "Amasaman".length, "Asato" to "Asato".length)
+    println(mapingss)
+
+
 }
