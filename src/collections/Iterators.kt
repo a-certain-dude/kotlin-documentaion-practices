@@ -17,4 +17,18 @@ fun main() {
     val iterateFood = someGhanaianFoods.iterator()
     while (iterateFood.hasNext())
         println(iterateFood.next())
+
+
+    println("\nUsing list Iterator objects")
+    val listIterator = someGhanaianFoods.listIterator()
+    while (listIterator.hasNext())
+        println(listIterator.next())
+
+    println("******************")
+
+    // this works because of the earlier iteration to the last
+    while (listIterator.hasPrevious()) {
+        println("Previous: ${listIterator.previous() + ", Index:" + "${listIterator.previousIndex()}"}")
+    }
+
 }
