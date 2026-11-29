@@ -1,4 +1,4 @@
-package collections
+package collections.iterators
 
 fun main() {
     val someGhanaianFoods = listOf<String>("How", "to", "prepare", "banku", "ampesie")
