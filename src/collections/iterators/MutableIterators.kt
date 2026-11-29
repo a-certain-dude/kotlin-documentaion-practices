@@ -9,6 +9,7 @@ fun main() {
     println("Before moving next to remove: $noMisinNumbers")
     mutableIterateNoMissing.next()
     mutableIterateNoMissing.remove()
+    println("After moving next to remove: $noMisinNumbers")
     println(noMisinNumbers)
 
 }
