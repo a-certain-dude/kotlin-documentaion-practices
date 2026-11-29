@@ -6,6 +6,7 @@ fun main() {
 
     val noMisinNumbers = mutableListOf("One", "Two", "Three", "Four", "Five")
     val mutableIterateNoMissing = noMisinNumbers.iterator()
+    println("Before moving next to remove: $noMisinNumbers")
     mutableIterateNoMissing.next()
     mutableIterateNoMissing.remove()
     println(noMisinNumbers)
