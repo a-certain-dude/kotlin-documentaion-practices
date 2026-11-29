@@ -21,6 +21,8 @@ fun main() {
     println(fillInTheMissingNumbers) // prints them out
     iteratorMisin.next()  //   cursor or arrow moves to next item, Five
     iteratorMisin.set("Three")  // Replaces Five with Three
+    iteratorMisin.next()
+    iteratorMisin.set("Four")
     println(fillInTheMissingNumbers)
 
 }
