@@ -20,15 +20,19 @@ fun main() {
 
 
     println("\nUsing list Iterator objects")
-    val listIterator = someGhanaianFoods.listIterator()
-    while (listIterator.hasNext())
+    val someAkanFoods = listOf("Fufu", "Benku", "Ampesie", "Nyomba", "Aprapransa")
+    val okay = listOf("One", "Two", "Three", "Four")
+    val listIterator = okay.listIterator()
+    while (listIterator.hasNext()) {
         println(listIterator.next())
-
+        println(listIterator.nextIndex())
+    }
     println("******************")
 
     // this works because of the earlier iteration to the last
     while (listIterator.hasPrevious()) {
-        println("Previous: ${listIterator.previous() + ", Index:" + "${listIterator.previousIndex()}"}")
+        println("Value: ${listIterator.previousIndex()} Index:  ${listIterator.previous()}")
     }
+
 
 }
