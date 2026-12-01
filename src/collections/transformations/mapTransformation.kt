@@ -28,5 +28,9 @@ fun main() {
 
     println(months.map { it?.length })
 
+    // map transformation
+    val population = mapOf("ho" to 99_300, "asato" to 3_400, "pampawie" to 3_500)
+    population.mapKeys { println(it.key.uppercase()) }
+    population.mapValues { println(it.value + it.key.length) }
 
 }
