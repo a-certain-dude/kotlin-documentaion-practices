@@ -23,5 +23,10 @@ fun main() {
     val y = numSet.mapNotNull { value -> if (value == 0) null else value * 3 }
     println(y)
 
+    val months = listOf("January", "February", null, "April")
+    println(months.mapNotNull { it?.length })
+
+    println(months.map { it?.length })
+
 
 }
