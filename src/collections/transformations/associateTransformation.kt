@@ -1,2 +1,11 @@
 package collections.transformations
 
+fun main() {
+    /**
+     * assSome creates a map with someItems being
+     * the Key and items.length being
+     * the value
+     * */
+    val someItems = listOf("One", "Two", "Three", "Four", "Five", "Six")
+    val assSome = someItems.associateWith { items -> items.length }
+    println(assSome)
