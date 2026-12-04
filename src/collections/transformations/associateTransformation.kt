@@ -9,3 +9,7 @@ fun main() {
     val someItems = listOf("One", "Two", "Three", "Four", "Five", "Six")
     val assSome = someItems.associateWith { items -> items.length }
     println(assSome)
+
+    // Creates a pair of both, making the lie by each other.
+    println(someItems zip assSome.values)
+}
