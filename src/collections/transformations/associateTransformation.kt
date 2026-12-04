@@ -10,10 +10,10 @@ fun main() {
     val assWithSome = someItems.associateWith { items -> items.length }
     println(assWithSome)
 
-    //associateBy generates the key and make the called-on collection the values
+    //associateBy generates the keys and make the called-on collection the values
     val someItemsX = listOf("One", "Two", "Three", "TTaTa", "Four", "Five", "Six")
     val assBySome = someItemsX.associateBy { it.first().uppercase() }
-    
+
     /**
      *  Two,Three are left out because Their
      *  first letters(the keys) are the same.
@@ -23,6 +23,12 @@ fun main() {
      */
 
     println(assBySome)
+    println("*****")
+    println(
+        someItemsX.associateBy(
+            keySelector = { letter -> letter.first().uppercase() },
+            valueTransform = { it.length })
+    )
 
     // Creates a pair of both, making the lie by each other.
     println(someItems zip assWithSome.values)
