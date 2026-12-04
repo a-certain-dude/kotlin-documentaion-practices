@@ -10,6 +10,19 @@ fun main() {
     val assWithSome = someItems.associateWith { items -> items.length }
     println(assWithSome)
 
+    //associateBy generates the key and make the called-on collection the values
+    val someItemsX = listOf("One", "Two", "Three", "TTaTa", "Four", "Five", "Six")
+    val assBySome = someItemsX.associateBy { it.first().uppercase() }
+    
+    /**
+     *  Two,Three are left out because Their
+     *  first letters(the keys) are the same.
+     *  Only TTata would be left, since is the
+     *  last one.
+     *  That's what the rule says.
+     */
+
+    println(assBySome)
 
     // Creates a pair of both, making the lie by each other.
     println(someItems zip assWithSome.values)
