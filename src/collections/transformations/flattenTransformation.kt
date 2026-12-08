@@ -1,5 +1,7 @@
 package collections.transformations
 
+data class StringItems(val strings: List<String>)
+
 fun main() {
 
     val nestedList =
