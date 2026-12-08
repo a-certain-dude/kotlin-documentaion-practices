@@ -9,7 +9,8 @@ fun main() {
             setOf("Green", "Yellow", "Brown")
         )
     val dismantledNestedList = nestedList.flatten()
-    val transList = dismantledNestedList.mapIndexed { i, s -> s.uppercase() + " - ${i + 1}" }
+    val transList = dismantledNestedList
+        .mapIndexed { i, s -> s.uppercase() + " - ${i + 1}" }
     println(transList)
 
 }
