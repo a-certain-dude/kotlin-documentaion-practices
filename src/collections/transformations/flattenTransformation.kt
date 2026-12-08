@@ -4,6 +4,15 @@ data class StringItems(val strings: List<String>)
 
 fun main() {
 
+    val nestedStringItems = listOf(
+        StringItems(listOf("Red", "Yellow", "Green")),
+        StringItems(listOf("Stop", "Get ready", "Go")),
+        StringItems(listOf("Danger", "Riches", "Life"))
+    )
+
+    val flatMapStringItems = nestedStringItems.flatMap { it.strings }
+    println(flatMapStringItems)
+
     val nestedList =
         listOf(
             listOf("Akosua", "Menu", "Mensah", "Miensah"),
